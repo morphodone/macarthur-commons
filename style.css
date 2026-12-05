@@ -93,17 +93,23 @@ p {
   margin: 20px 0;
 }
 
-.board-list {
+.board-list,
+.documents ul,
+.board-members ul {
   list-style: none;
   padding: 0;
 }
 
-.board-list li {
+.board-list li,
+.documents li,
+.board-members li {
   padding: 8px 0;
   border-bottom: 1px solid #e0e0e0;
 }
 
-.board-list li:last-child {
+.board-list li:last-child,
+.documents li:last-child,
+.board-members li:last-child {
   border-bottom: none;
 }
 
@@ -114,7 +120,8 @@ p {
   margin: 20px 0;
 }
 
-.position {
+.position,
+.board-members li strong {
   font-weight: 600;
   color: #2c3e50;
 }
